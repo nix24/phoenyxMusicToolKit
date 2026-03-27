@@ -1,0 +1,43 @@
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+
+### Environments ###
+.env
+.env.*
+venv/
+env/
+.venv/
+.python-version
+
+### Packaging / build ###
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+.Python
+
+### Logs / coverage / testing ###
+*.log
+logs/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+.nox/
+
+### IDE / editor ###
+.vscode/
+.idea/
+*.swp
+*.swo
+
+### OS ###
+.DS_Store
+Thumbs.db
+

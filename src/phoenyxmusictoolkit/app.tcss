@@ -1,0 +1,188 @@
+Screen {
+    background: #0c1016;
+    color: #ecf2f8;
+}
+
+#page {
+    padding: 1 2;
+    overflow-y: auto;
+    scrollbar-size: 1 1;
+}
+
+#page > * {
+    margin-bottom: 1;
+}
+
+.panel {
+    background: #121923;
+    border: tall #273347;
+    padding: 1 2;
+}
+
+#hero {
+    height: auto;
+}
+
+#hero_title {
+    height: auto;
+    text-style: bold;
+    color: #f7fbff;
+}
+
+#hero_subtitle,
+#hero_workflow {
+    height: auto;
+    color: #a7b4c3;
+}
+
+#action_strip {
+    height: auto;
+    padding: 1 2;
+    background: #101722;
+    border: round #314355;
+}
+
+#action_strip > * {
+    margin-right: 1;
+}
+
+#action_strip Button {
+    width: 1fr;
+    min-height: 3;
+    text-style: bold;
+}
+
+#action_strip.compact > * {
+    margin-right: 0;
+    margin-bottom: 1;
+}
+
+#toggle_log {
+    width: auto;
+    min-width: 14;
+    background: #374151;
+}
+
+#detect {
+    background: #1f6feb;
+}
+
+#scan {
+    background: #d97706;
+}
+
+#copy {
+    background: #238636;
+}
+
+#status {
+    height: auto;
+    padding: 0 1;
+    background: #15202b;
+    border: round #29465a;
+    color: #dcecf9;
+}
+
+#workspace {
+    height: auto;
+}
+
+#workspace > * {
+    margin-right: 1;
+}
+
+#content_area {
+    height: auto;
+}
+
+#content_area > * {
+    margin-right: 1;
+}
+
+#main_column {
+    width: 2fr;
+    height: auto;
+}
+
+#workspace.compact > *,
+#content_area.compact > * {
+    margin-right: 0;
+    margin-bottom: 1;
+}
+
+#connection_panel,
+#next_panel,
+#results_panel {
+    width: 1fr;
+}
+
+.panel_title {
+    height: auto;
+    margin-bottom: 1;
+    text-style: bold;
+    color: #f7fbff;
+}
+
+.field_row {
+    height: auto;
+    margin-bottom: 1;
+}
+
+.field_row > * {
+    margin-right: 1;
+}
+
+.field_label {
+    width: 16;
+    padding-top: 1;
+    color: #c9d6e3;
+}
+
+#connection_panel Input {
+    width: 1fr;
+}
+
+#destination_picker {
+    width: 1fr;
+}
+
+#destination_picker > * {
+    margin-right: 1;
+}
+
+#browse_destination {
+    width: auto;
+    min-width: 12;
+}
+
+#log_hint,
+#next_step,
+#device_summary {
+    height: auto;
+    color: #c9d6e3;
+}
+
+#device_summary {
+    margin-top: 1;
+}
+
+#results_panel {
+    height: auto;
+}
+
+#tracks {
+    height: 16;
+    min-height: 10;
+}
+
+#log_panel {
+    width: 1fr;
+    min-width: 34;
+    height: auto;
+    min-height: 16;
+}
+
+#log {
+    height: 14;
+    border: round #273347;
+}
